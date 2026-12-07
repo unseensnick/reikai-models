@@ -45,3 +45,21 @@ SAM 2.1 tiny, which cuts out each bubble's shape so the page's lettering can be 
 ### Licences and credit
 
 - **SAM 2.1** by [Meta](https://github.com/facebookresearch/sam2), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)), in the ONNX export and int8 compression by [onnx-community](https://huggingface.co/onnx-community), under the same licence.
+
+## models-3
+
+LaMa tuned on manga and anime, which fills the art behind lettering a page erase took away.
+
+| File | Bytes | SHA-256 | Licence |
+|---|---|---|---|
+| `lama_manga.onnx` | 208,244,411 | `d88053fe8a1b412f67af091dd84bfd02dd7a0750d153f5d9aad55a84662472d5` | MIT and Apache-2.0 |
+
+### Sources and changes
+
+- `lama_manga.onnx` is made from `lama_large_512px.ckpt` of [dreMaz/AnimeMangaInpainting](https://huggingface.co/dreMaz/AnimeMangaInpainting) at revision `2953a4e935bf01ad1471f6cbfd26ab81abeeb92d` (SHA-256 `11d30fbb3000fb2eceae318b75d9ced9229d99ae990a7f8b3ac35c8d31f2c935`). Changes: exported to ONNX with its input size left open (height and width each a multiple of 32), and each Fourier layer written as matrix products built from the input's size in place of its FFT, which ONNX Runtime runs slowly at sizes that are not a power of two. The weights are unchanged; on a random 512 x 512 test its output is within 0.001 of the original's, on a 0 to 255 scale.
+- Inputs: `image` (1, 3, H, W) RGB in 0 to 1, `mask` (1, 1, H, W) of 0 or 1. Output (1, 3, H, W) RGB in 0 to 255.
+
+### Licences and credit
+
+- The manga and anime fine-tune by [dreMaz](https://huggingface.co/dreMaz), under the MIT License ([LICENSES/MIT.txt](LICENSES/MIT.txt)).
+- It starts from **Big LaMa** by [Roman Suvorov et al.](https://github.com/advimman/lama), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
