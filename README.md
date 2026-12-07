@@ -26,3 +26,22 @@ The free page reader: a text detector that finds the lettering on a page, and ma
 - **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
 - **Manga OCR** by [kha-white](https://github.com/kha-white/manga_ocr), published under the Apache License 2.0. Its image encoder starts from [facebook/deit-base-patch16-224](https://huggingface.co/facebook/deit-base-patch16-224) (Apache License 2.0).
 - Its text decoder and its vocabulary start from **BERT base Japanese (character tokenization, v2)** by the [Tohoku NLP Group](https://huggingface.co/cl-tohoku), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The decoder and the vocabulary are shared here under CC BY-SA 4.0 as well, with this credit and the changes listed above.
+
+## models-2
+
+SAM 2.1 tiny, which cuts out each bubble's shape so the page's lettering can be cleaned without touching its outline. Each model file is beside the weights file it names, so all four keep the names they were published under.
+
+| File | Bytes | SHA-256 | Licence |
+|---|---|---|---|
+| `vision_encoder_int8.onnx` | 440,423 | `d848e08b747ba44ee59b31246988528d5ecc67d1e1c0a2f5c08395c86d92176f` | Apache-2.0 |
+| `vision_encoder_int8.onnx_data` | 52,573,088 | `4359d45f8aafcbc69f945e714af7fb06b74b24c753b5af86b6a230ecd0e737bc` | Apache-2.0 |
+| `prompt_encoder_mask_decoder_int8.onnx` | 289,885 | `e53727dc441a3c8716dd4a606d5bbf920e33e7545d1a6ff843c9fb804c7d19b6` | Apache-2.0 |
+| `prompt_encoder_mask_decoder_int8.onnx_data` | 8,662,016 | `fdb3179a32388267a944a416c0f992c77a138b69a4bfd94f0bbf7089430d7489` | Apache-2.0 |
+
+### Sources and changes
+
+- All four are the files of the same names in `onnx/` of [onnx-community/sam2.1-hiera-tiny-ONNX](https://huggingface.co/onnx-community/sam2.1-hiera-tiny-ONNX) at revision `b9034919d2d898944252ac8984061e0efa48ed21`, unchanged. That repository exported and compressed [facebook/sam2.1-hiera-tiny](https://huggingface.co/facebook/sam2.1-hiera-tiny) (revision `de431c4043854a71d8101e17995dfe596bf101a5`).
+
+### Licences and credit
+
+- **SAM 2.1** by [Meta](https://github.com/facebookresearch/sam2), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)), in the ONNX export and int8 compression by [onnx-community](https://huggingface.co/onnx-community), under the same licence.
