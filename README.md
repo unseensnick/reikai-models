@@ -63,3 +63,22 @@ LaMa tuned on manga and anime, which fills the art behind lettering a page erase
 
 - The manga and anime fine-tune by [dreMaz](https://huggingface.co/dreMaz), under the MIT License ([LICENSES/MIT.txt](LICENSES/MIT.txt)).
 - It starts from **Big LaMa** by [Roman Suvorov et al.](https://github.com/advimman/lama), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+
+## models-4
+
+PP-OCRv5's text recogniser, which reads the original lettering a second time so a misreading by the model that reads the page can be caught before it is translated.
+
+| File | Bytes | SHA-256 | Licence |
+|---|---|---|---|
+| `ppocrv5_rec.onnx` | 16,534,782 | `da72dc72ca4dc220df0dfde68c1dedc31c58d3e76a25871122e5056227d50092` | Apache-2.0 |
+| `ppocrv5_rec_dict.txt` | 74,012 | `d1979e9f794c464c0d2e0b70a7fe14dd978e9dc644c0e71f14158cdf8342af1b` | Apache-2.0 |
+
+### Sources and changes
+
+- `ppocrv5_rec.onnx` is `inference.onnx` from [PaddlePaddle/PP-OCRv5_mobile_rec_onnx](https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec_onnx) at revision `ed152b8b495f84de93cda5709d768548a9127622`, unchanged apart from its name.
+- `ppocrv5_rec_dict.txt` is the `PostProcess.character_dict` list of that repository's `inference.yml` (SHA-256 `5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e`), one entry per line in its order, with nothing added or removed. The model's 18,385 output classes are a blank, these 18,383 entries, then a space, as PaddleOCR's `CTCLabelDecode` reads them.
+- Input: `x` (1, 3, 48, W), a text line turned to run left to right, scaled to a height of 48, its channels in BGR order (as PaddleOCR decodes images), each in -1 to 1.
+
+### Licences and credit
+
+- **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
