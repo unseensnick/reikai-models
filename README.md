@@ -82,3 +82,20 @@ PP-OCRv5's text recogniser, which reads the original lettering a second time so 
 ### Licences and credit
 
 - **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+
+## test-pages-1
+
+Test data, not a model: eight comic pages run through the translation spike, with what each stage of it answered, for the app's page erase, fill and lettering parity tests. Reikai's CI downloads it; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-1.zip` | 79,820,790 | `f61b7480f7b129ad719a22037c5a845fafda2fd3a0db9a473d661683717729e0` |
+
+### Pages and credit
+
+- **ブラックジャックによろしく** 佐藤秀峰 / **Give My Regards to Black Jack**, SHUHO SATO: two pages of volume 1, under the author's free secondary-use terms (https://densho810.com/free/).
+- **正チャンの其後** (1926), 小星 作, 東風人 絵: two pages from 国立国会図書館デジタルコレクション (info:ndljp/pid/1717943), public domain.
+- **서울,메밀꽃**, 기증 고성하, 공유마당, 기증저작물 자유이용: slices of episodes 1 and 3.
+- **國防online: 攜手同心、共渡難關** (2018), 國防部軍事新聞通訊社, via Wikimedia Commons: two pages, free use with attribution.
+
+The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
