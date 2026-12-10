@@ -99,3 +99,27 @@ Test data, not a model: eight comic pages run through the translation spike, wit
 - **國防online: 攜手同心、共渡難關** (2018), 國防部軍事新聞通訊社, via Wikimedia Commons: two pages, free use with attribution.
 
 The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-2
+
+Test data: the eight pages of test-pages-1 recorded again, plus two overlaid pages made from them, for the same parity tests.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-2.zip` | 106,760,073 | `afc8dfb8f57894c7ee74a946d94efa251af4f84b093234e52cf92e0bf42768ce` |
+
+### Pages and credit
+
+The eight pages and credits of test-pages-1, plus `over_ja_bj_p2` and `over_zh_mnd_p1`: two of those pages with their English lettered over the original without erasing it, as a scanlation that skipped the clean does. The zip's `README.md` says how each page was made.
+
+## test-pages-4
+
+Test data: the ten pages of test-pages-2 recorded again after the erase learned to grow a region's box to its whole text column. Reikai's CI downloads it in place of test-pages-2; the app never does. There is no test-pages-3.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-4.zip` | 106,663,274 | `c639d1957a2ebfebc7362b928f5991a7976342102d198dde2e633fef3a4e3c27` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-2. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
