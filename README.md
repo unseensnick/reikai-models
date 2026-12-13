@@ -135,3 +135,15 @@ Test data: the ten pages of test-pages-3 with their lettering recorded again aft
 ### Pages and credit
 
 The ten pages and credits of test-pages-3. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-5
+
+Test data: the ten pages of test-pages-4 with their lettering recorded again after a bubble's lines learned to centre on one axis, as a letterer keeps them; every page's lettering changed. Reikai's CI downloads it in place of test-pages-4; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-5.zip` | 106,664,547 | `6f4875a2504e23bec96138ffbf3b63b553555535161eaa4ba34fc84cbc1ff0e4` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-4. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
