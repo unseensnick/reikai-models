@@ -123,3 +123,15 @@ Test data: the ten pages of test-pages-2 recorded again after the erase learned 
 ### Pages and credit
 
 The ten pages and credits of test-pages-2. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-4
+
+Test data: the ten pages of test-pages-3 with their lettering recorded again after a caption whose English fits its box at no readable size learned to take the art around it; only `raw_ja_bj_p2`'s lettering changed. Reikai's CI downloads it in place of test-pages-3; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-4.zip` | 106,662,549 | `6d1d634b9172255718a2695ffe1183513f7abca9ecb570bec567af513a5de674` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-3. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
