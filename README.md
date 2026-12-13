@@ -147,3 +147,27 @@ Test data: the ten pages of test-pages-4 with their lettering recorded again aft
 ### Pages and credit
 
 The ten pages and credits of test-pages-4. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-6
+
+Test data: the ten pages of test-pages-5 with their erase and fill recorded again after a bubble's own text learned to go where SAM's shape stops short of it, and a caption's next column left out of its text block to go whole; four pages changed. Reikai's CI downloads it in place of test-pages-5; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-6.zip` | 106,854,487 | `fd015d593d43a67da55b72d4f981ccdce93754b98500e3a3eb699b90388c03a8` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-5. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-7
+
+Test data: the ten pages of test-pages-5 with their erase and fill recorded again after a bubble's own text learned to go where SAM's shape stops short of it, and a caption's next column (and a last glyph carried to the head of the column after) left out of its text block to go whole; four pages changed. It replaces test-pages-6, which held an earlier version of the same change. Reikai's CI downloads it in place of test-pages-5; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-7.zip` | 106,849,510 | `f1fb1cc27fed5142dd23f9372ce20bfb5755656fd82183b0649488f80c9a25a2` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-5. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
