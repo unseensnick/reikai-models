@@ -171,3 +171,15 @@ Test data: the ten pages of test-pages-5 with their erase and fill recorded agai
 ### Pages and credit
 
 The ten pages and credits of test-pages-5. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-8
+
+Test data: the ten pages of test-pages-7 with their erase, fill and lettering recorded again after a caption's slanted text line learned to grow by its strokes' band rather than its tall box, which took a wide strip of art round it; four pages changed, and `raw_zh_mnd_p2` gained the bubble in its fourth panel that its recorded read had left out, added by hand with its English. Reikai's CI downloads it in place of test-pages-7; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-8.zip` | 105,922,841 | `ec11cb8da538419c1ab3af05ac6fcc727d592def0a32fb28aa3ebcea7be0fb77` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-7. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
