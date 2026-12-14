@@ -183,3 +183,15 @@ Test data: the ten pages of test-pages-7 with their erase, fill and lettering re
 ### Pages and credit
 
 The ten pages and credits of test-pages-7. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-9
+
+Test data: the ten pages of test-pages-8 with their fill and lettering recorded again after LaMa learned to read each patch at its own size instead of half, and the lettering to go white, outlined in black, on a dark ground; the fill of eight pages changed, and every lettering record now holds each line's ink. Reikai's CI downloads it in place of test-pages-8; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-9.zip` | 117,825,909 | `f1d15c4c666c4a61c19e615b05e7811379068b170a65c4d6259afbcff5f554e5` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-8. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
