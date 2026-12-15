@@ -226,7 +226,7 @@ Test data: the ten pages of test-pages-10 with their erase, fill and lettering r
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `test-pages-12.zip` | 117,857,752 | `b89661ff655787ab5c292b74d29cd5b6a0095e1435bb08754edb1be2f48ac0cb` |
+| `test-pages-12.zip` | 117,857,557 | `ce24b983e8de2325ba61720ea72d06736a8b80142bc4b82efbee5313d9e6d6de` |
 
 ### Pages and credit
 
