@@ -219,3 +219,15 @@ Test data: the ten pages of test-pages-10 with their erase, fill and lettering r
 ### Pages and credit
 
 The ten pages and credits of test-pages-10. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-12
+
+Test data: the ten pages of test-pages-10 with their erase, fill and lettering recorded again after a slanted caption learned to erase its lines' convex hull instead of its upright box, and only its strokes where it is lettered in light fill and dark outline; only `raw_zh_mnd_p2` changed, its slanted caption keeping the art under and between its glyphs. It replaces test-pages-11, which held an earlier version of the same change. Reikai's CI downloads it in place of test-pages-11; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-12.zip` | 117,857,752 | `b89661ff655787ab5c292b74d29cd5b6a0095e1435bb08754edb1be2f48ac0cb` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-10. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
