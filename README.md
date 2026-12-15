@@ -195,3 +195,15 @@ Test data: the ten pages of test-pages-8 with their fill and lettering recorded 
 ### Pages and credit
 
 The ten pages and credits of test-pages-8. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
+
+## test-pages-10
+
+Test data: the ten pages of test-pages-9 with their erase and lettering recorded again after a region's lines of one size stopped splitting into a name plate's own-size lines; only `raw_zh_mnd_p1` changed, its date box now lettered as one bubble. Reikai's CI downloads it in place of test-pages-9; the app never does.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `test-pages-10.zip` | 117,825,954 | `c1c3c9505a1bb4071566cf8a67e0ffb34eab3a4667f2a681a51e94dff474c75a` |
+
+### Pages and credit
+
+The ten pages and credits of test-pages-9. The English and the lettering in the recordings are machine output made for testing, not translations of these works. The zip's `README.md` says how each page was made.
