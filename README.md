@@ -83,6 +83,24 @@ PP-OCRv5's text recogniser, which reads the original lettering a second time so 
 
 - **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
 
+## models-5
+
+comic-translate's bubble detector, which finds each speech bubble on a page, so its lettering is grouped, erased and lettered bubble by bubble. It takes the place of SAM (models-2), which the app no longer fetches.
+
+| File | Bytes | SHA-256 | Licence |
+|---|---|---|---|
+| `detector-v4-s_int8.onnx` | 11,120,765 | `5fe9e4f576e49d4e7e8b0e029d6d3cdc252abd4694113e1cae120e62c931ea79` | Apache-2.0 |
+
+### Sources and changes
+
+- `detector-v4-s_int8.onnx` is the file of the same name in [ogkalu/comic-text-and-bubble-detector](https://huggingface.co/ogkalu/comic-text-and-bubble-detector) at revision `16e8a622f91fabc6b5b65c96d32d1183f8843546`, unchanged.
+- Inputs: `images` (1, 3, 640, 640), the page resized whole, RGB in 0 to 1; `orig_target_sizes` (1, 2), the page's width and height as int64. Outputs: `labels` (1, 300), `boxes` (1, 300, 4) as x0, y0, x1, y1 in the page's pixels, and `scores` (1, 300). Classes: 0 a bubble, 1 text in a bubble, 2 text outside a bubble.
+
+### Licences and credit
+
+- **Comic text and bubble detector** by [ogkalu](https://huggingface.co/ogkalu), an RT-DETR-v2 r50vd model fine-tuned on about 11,000 manga, webtoon, manhua and western comic images, under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+- It is built on **RT-DETR** by [Wenyu Lv et al.](https://github.com/lyuwenyu/RT-DETR), under the Apache License 2.0.
+
 ## test-pages-1
 
 Test data, not a model: eight comic pages run through the translation spike, with what each stage of it answered, for the app's page erase, fill and lettering parity tests. Reikai's CI downloads it; the app never does.
