@@ -120,16 +120,17 @@ PP-OCRv5's Korean text recogniser, which reads a Korean page's lettering a secon
 
 - **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
 
-## test-pages-1
+## test-pages-2
 
-Test data, not a model: seven comic pages run through the manga translation spike, with what each stage of it answered (the page, the text detector's mask, the regions and their English, each bubble shape, the erase, each fill stage and inpainting patch, and every lettering width and line), for the app's page erase, fill and lettering parity tests. Reikai's CI downloads it and replays the app's own erase, fill and lettering against it; the app never does. Earlier test-pages sets, recorded against earlier versions of the spike, were deleted, and the numbering started again at 1.
+Test data, not a model: ten comic pages run through the manga translation spike, with what each stage of it answered (the page, the text detector's mask, the regions and their English, each bubble shape, the erase, each fill stage and inpainting patch, and every lettering width and line), for the app's page erase, fill and lettering parity tests. Reikai's CI downloads it and replays the app's own erase, fill and lettering against it; the app never does. Earlier test-pages sets, recorded against earlier versions of the spike, were deleted.
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `test-pages-1.zip` | 73,512,494 | `cb4b7b859c7b0793f441c82cb5929779181d4b2ddce0cb553651d454d83cad95` |
+| `test-pages-2.zip` | 105,254,220 | `6b8cc8ba29c23a4c206e339e442db7ee02f90cd91975dc1909ae0ba9ca6e91c6` |
 
 ### Pages and credit
 
+- **いけいけ！百科事典娘**, 描いた人 カスガ / **Go Go! Encyclopedia Girls**, drawn by Kasuga: pages 1 and 2 from Wikimedia Commons, under CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), scaled up, with one of them lettered over in English. Everything in the set made from them is shared under the same licence.
 - **正チャンの其後** (1926), 小星 作, 東風人 絵: two pages from 国立国会図書館デジタルコレクション (info:ndljp/pid/1717943), public domain.
 - **서울,메밀꽃**, 기증 고성하, 공유마당, 기증저작물 자유이용: slices of episodes 1 and 3.
 - **國防online: 攜手同心、共渡難關** (2018), 國防部軍事新聞通訊社, via Wikimedia Commons: two pages, free use with attribution, and one of them with its English lettered over the original without erasing it, as a scanlation that skipped the clean does.
