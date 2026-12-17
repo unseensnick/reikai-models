@@ -101,6 +101,25 @@ comic-translate's bubble detector, which finds each speech bubble on a page, so 
 - **Comic text and bubble detector** by [ogkalu](https://huggingface.co/ogkalu), an RT-DETR-v2 r50vd model fine-tuned on about 11,000 manga, webtoon, manhua and western comic images, under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
 - It is built on **RT-DETR** by [Wenyu Lv et al.](https://github.com/lyuwenyu/RT-DETR), under the Apache License 2.0.
 
+## models-6
+
+PP-OCRv5's Korean text recogniser, which reads a Korean page's lettering a second time, so a misreading by the model that reads the page can be caught before it is translated, as models-4's recogniser does for Japanese and Chinese.
+
+| File | Bytes | SHA-256 | Licence |
+|---|---|---|---|
+| `ppocrv5_korean_rec.onnx` | 13,418,787 | `92f0b7785e64fc9090106a241cf4c1eb97472824558272751b88a2a4476d3a08` | Apache-2.0 |
+| `ppocrv5_korean_rec_dict.txt` | 47,451 | `a88071c68c01707489baa79ebe0405b7beb5cca229f4fc94cc3ef992328802d7` | Apache-2.0 |
+
+### Sources and changes
+
+- `ppocrv5_korean_rec.onnx` is `inference.onnx` from [PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx](https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx) at revision `5c6f574b8e2230adf4287b33e736d71b9fabd28e`, unchanged apart from its name.
+- `ppocrv5_korean_rec_dict.txt` is the `PostProcess.character_dict` list of that repository's `inference.yml` (SHA-256 `f757fa1c40e99edcf27e9cce879b93eb2a51fa46f5ef39095689b8c37dd75998`), one entry per line in its order, with nothing added or removed. The model's 11,947 output classes are a blank, these 11,945 entries, then a space, as PaddleOCR's `CTCLabelDecode` reads them.
+- Input: `x` (1, 3, 48, W), as models-4's recogniser takes it.
+
+### Licences and credit
+
+- **PP-OCRv5** by [PaddlePaddle](https://github.com/PaddlePaddle/PaddleOCR), under the Apache License 2.0 ([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
+
 ## test-pages-1
 
 Test data, not a model: eight comic pages run through the translation spike, with what each stage of it answered, for the app's page erase, fill and lettering parity tests. Reikai's CI downloads it; the app never does.
